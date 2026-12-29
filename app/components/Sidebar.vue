@@ -30,7 +30,7 @@ const navItems = [
   { id: 'contact', label: 'Contact', icon: Mail }
 ]
 
-const activeId = useState('activeId', () => 'home')
+const activeId = defineModel<string>('modelValue', { default: 'home' })
 </script>
 
 <template>
