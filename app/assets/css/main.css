@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+:root {
+  /* Recommended Palette - Light Theme */
+  --color-canvas-light: #F8FBFF;
+  --color-surface-light: #FFFFFF;
+  --color-text-light: #181824;
+  --color-violet-light: #5335C5;
+  --color-teal-light: #3F7F85;
+
+  /* Recommended Palette - Dark Theme */
+  --color-canvas-dark: #101225;
+  --color-surface-dark: #141430;
+  --color-text-dark: #F8FBFF;
+  --color-violet-dark: #9D70FF;
+  --color-teal-dark: #77F8D1;
+
+  /* Default Theme Tokens (Light Mode Default) */
+  --color-canvas: var(--color-canvas-light);
+  --color-surface: var(--color-surface-light);
+  --color-text: var(--color-text-light);
+  --color-violet: var(--color-violet-light);
+  --color-teal: var(--color-teal-light);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:where(:not([data-theme="light"])) {
+    --color-canvas: var(--color-canvas-dark);
+    --color-surface: var(--color-surface-dark);
+    --color-text: var(--color-text-dark);
+    --color-violet: var(--color-violet-dark);
+    --color-teal: var(--color-teal-dark);
+  }
+}
+
+:root[data-theme="dark"] {
+  --color-canvas: var(--color-canvas-dark);
+  --color-surface: var(--color-surface-dark);
+  --color-text: var(--color-text-dark);
+  --color-violet: var(--color-violet-dark);
+  --color-teal: var(--color-teal-dark);
+}
